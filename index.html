@@ -1,0 +1,116 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Scrambled Eggs</title>
+    <style>
+        html {
+        --s: 20px; /* control the size*/
+        --c1: #c02942;
+        --c2: #53777a;
+        --c3: #ecd078;
+        
+        --g: var(--s); /* gap between lines */
+        background:
+            conic-gradient(at var(--s) calc(100% - var(--s)),#0000 270deg,var(--c1) 0) calc(var(--s) + var(--g)) 0,
+            linear-gradient(var(--c2) var(--s),#0000 0) 0 var(--g),
+            conic-gradient(at var(--s) calc(100% - var(--s)),#0000 90deg,var(--c2) 0 180deg, var(--c1) 0),
+            var(--c3);
+        background-size: calc(2*(var(--s) + var(--g))) calc(2*(var(--s) + var(--g)));
+        }
+        
+        h1{
+            text-align: center;
+        }
+
+        #container{
+            border:1px solid rgb(255, 255, 255);
+            background-color: aliceblue;
+            width: 92%;
+            max-width: 760px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        #ingredients{
+            border: 20px solid aliceblue;
+            background-color: aliceblue;
+            text-align: center;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        #stepsheading{
+            padding: 0 20px 20px;
+            background-color: aliceblue;
+            text-align: center;
+            font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-size: xx-large;
+        }
+
+        #steps{
+            padding: 0 20px 20px;
+            background-color: aliceblue;
+            text-align: center;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        #closingremark{
+            text-align: center;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        
+
+
+    </style>
+</head>
+<body>
+
+    <div id="container">
+        <header>
+            <h1> The Ultimate Recipe for Scrambled Eggs</h1>
+        </header>
+
+
+        <img src="3315947982_3b237cb1a5_c.jpg" width="100%" height="auto" alt="Scrambled Egg on a Toast">
+        
+        <div id="stepsheading">
+            <p>What you need:</p>
+        </div>
+
+        <div id="ingredients">
+            <li>3-4 Large Eggs</li>
+            <li>1 Tablespoon Butter (unsalted preferred)</li>
+            <li>1-2 Tablespoons Dairy (optional: milk, heavy cream, or sour cream for extra creaminess)</li>
+            <li>Salt & Pepper to taste</li>
+            <li>Optional: Fresh chives or grated cheese for finishing</li>
+            </ul>
+        </div>
+
+        <div id="stepsheading">
+            <p>How to Make it Ultimate:</p>
+        </div>
+
+        <div id="steps">
+            <ol>
+                <li>Prep the Eggs: In a medium bowl, crack the eggs and add the dairy (if using) and a pinch of salt. Whisk vigorously with a fork or whisk for about 30–60 seconds until the mixture is uniform, slightly foamy, and no streaks of egg white remain.</li>
+                <li>Heat the Pan: Place a small nonstick skillet over medium-low heat. Add the butter and let it melt until it just begins to foam.</li>
+                <li>Cook Low and Slow: Pour the egg mixture into the center of the pan. Let it sit undisturbed for 10-15 seconds until the edges just start to set.</li>
+                <li>Scramble Gently: Using a rubber spatula, gently push the eggs from the edges toward the center. As you create open space, tilt the pan to allow the raw egg to flow into the empty spots. Continue to fold the eggs slowly, forming large, soft curds.</li>
+                <li>Remove Early: Remove the pan from the heat when the eggs are still slightly wet or creamy, but mostly set. They will finish cooking from the residual heat on the plate.</li>
+                <li>Serve: Season with fresh pepper and any desired toppings immediately.</li>
+            </ol>
+        </div>
+
+        <div id="closingremark">
+            <p>Congrats! You have just made a superb scrambled egg for your loved ones! Crunch away!</p>
+
+        </div>
+
+        <img src="scrambled-eggs.jpg" width="100%" height="auto" alt="Scrambled Egg on a Toast">
+        
+    </div>
+
+</body>
+</html>
